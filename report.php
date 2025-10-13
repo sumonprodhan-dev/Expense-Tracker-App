@@ -2,7 +2,7 @@
 require('fpdf/fpdf.php');
 include 'db.php';
 
-// মাস নেওয়া (যেমন ?month=2025-10)
+// মাস নেওয়া করা
 $month = isset($_GET['month']) ? $_GET['month'] : date('Y-m');
 
 class PDF extends FPDF {
@@ -30,7 +30,7 @@ $pdf->Cell(40,10,'Amount (TK)',1);
 $pdf->Cell(50,10,'Date',1);
 $pdf->Ln();
 
-// ডেটা আনা (selected month)
+// ডেটা আনা
 $sql = "SELECT * FROM expenses WHERE DATE_FORMAT(created_at, '%Y-%m') = '$month'";
 $result = $conn->query($sql);
 

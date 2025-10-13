@@ -1,7 +1,7 @@
 <?php
 include 'db.php';
 
-// Step 1: যেই ID এডিট করতে হবে সেটা URL থেকে আনো
+//যেই ID এডিট করতে হবে সেটা URL থেকে আনা
 if (isset($_GET['id'])) {
     $id = $_GET['id'];
     $result = $conn->query("SELECT * FROM expenses WHERE id=$id");
@@ -13,7 +13,7 @@ if (isset($_GET['id'])) {
     }
 }
 
-// Step 2: ফর্ম সাবমিট হলে ডাটাবেজ আপডেট করো
+//ফর্ম সাবমিট হলে ডাটাবেজ আপডেট
 if (isset($_POST['update'])) {
     $title = $_POST['title'];
     $amount = $_POST['amount'];
