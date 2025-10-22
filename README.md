@@ -29,7 +29,7 @@ A simple and easy-to-use personal expense tracking application to help you manag
 
 1. Clone the repository: `https://github.com/sumonprodhan-dev/Expense-Tracker-App`
 
-2. Navigate to the project folder: `cd binary-fashion-website-clone`
+2. Navigate to the project folder: `cd Expense-Tracker-App-clone`
 
 3. Open the project in your browser:  
    - Double-click `index.html`  
